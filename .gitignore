@@ -1,0 +1,12 @@
+# generated / disposable — rebuilt by the pipeline
+data/raw_cache/
+data/csv/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
