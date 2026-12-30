@@ -15,11 +15,10 @@ projecting how Boston's shot mix shifts with George replacing Brown.
 2. `scripts/load_sqlite.py` loads all of it into `data/nba_trade.db`, along
    with a hand-sourced `cap_context` table for the actual cap and trade
    numbers (picks, salaries, cap flexibility).
-3. `powerbi/trade_project.pbix` is the dashboard: a player-impact page, a
+3. `trade_project.pbix` is the dashboard: a player-impact page, a
    Boston-context page (including checking the "bottom-5 in paint attempts"
    claim against real data), and a projection page modeling Boston's shot mix
-   if George's shooting tendencies replace Brown's — plus my actual take on
-   whether the trade was good for Boston.
+   if George's shooting tendencies replace Brown's.
 
 ## Running it
 
