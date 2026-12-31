@@ -44,8 +44,8 @@ trade gets Boston real cap flexibility going forward ($69M-$126M depending on
 scenario) but leans the roster further into perimeter shooting when its
 actual weak spot has been getting to the rim.
 
-The full case for the trade and the counter-case are both laid out on Page 3
-of the dashboard.
+The case for the trade, the case against it, and my verdict are on
+[my site](https://isaiahbomfim.github.io/#nba).
 
 ---
 
